@@ -1,4 +1,4 @@
-import { addTip, formatCurrency } from "./bill";
+import { addTip, formatCurrency, splitBill } from "./bill";
 
 describe("Função addTip",()=> {
     test("soma 10% de gorjeta sobre uma conta de R$ 100", () => {
@@ -23,3 +23,10 @@ describe("Função formatCurrency",()=>{
         expect(formatCurrency(1234.5)).toBe("R$ 1234,50");
     })
 })
+
+
+describe("Função splitBill", () => {
+    test("Divide 100 para 3 pessoas", () => {
+        expect(splitBill(100, 3)).toBeCloseTo(33.33);
+    });
+});

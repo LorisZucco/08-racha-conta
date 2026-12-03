@@ -16,3 +16,9 @@ export function formatCurrency(value) {
 }
 
 // formatCurrency(99); // Saída: R$ 99,00
+
+export function splitBill(total, people) {
+    const result = total / people;
+
+    return result
+}
