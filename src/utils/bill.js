@@ -22,3 +22,20 @@ export function splitBill(total, people) {
 
     return result
 }
+
+
+export function getSummary(total, people, percent) {
+    const totalWhithTip = addTip(total, percent);
+    
+    const individualBill = splitBill(totalWhithTip, people)
+    
+    console.log(totalWhithTip, individualBill)
+
+
+
+return{
+    total: totalWhithTip,
+    share: individualBill
+}
+}
+getSummary(2000, 4, 10 )
