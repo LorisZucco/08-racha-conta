@@ -39,18 +39,17 @@ export function getSummary(total, people, percent) {
 //  getSummary(2000, 4, 10 )
 
 
-export function getSummary(total, people, percent) {
-    const totalWhithTip = addTip(total, percent);
-    
-    const individualBill = splitBill(totalWhithTip, people)
-    
-    console.log(totalWhithTip, individualBill)
+
+// getSummary(2000, 4, 10 )
 
 
+export function getBillError(total, people) {
+  if (total <= 0 ) {
+    return "Informe o valor da conta"
+  }
 
-return{
-    total: totalWhithTip,
-    share: individualBill
+  if(people < 1) {
+    return "Informe pelo menos 1 pessoa"
+  }
+   return "";
 }
-}
-getSummary(2000, 4, 10 )
