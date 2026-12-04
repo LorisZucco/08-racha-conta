@@ -1,4 +1,4 @@
-import { addTip, formatCurrency, splitBill } from "./bill";
+import { addTip, formatCurrency, getBillError, splitBill } from "./bill";
 
 describe("Função addTip",()=> {
     test("soma 10% de gorjeta sobre uma conta de R$ 100", () => {
@@ -30,3 +30,22 @@ describe("Função splitBill", () => {
         expect(splitBill(100, 3)).toBeCloseTo(33.33);
     });
 });
+
+describe("Função getBillError", ()=>{
+
+    test ("pede o valor quando a conte é zero",()=>{
+    expect(getBillError(0, 2)).toBe("Informe o valor da conta");
+
+})
+ 
+test ("retorna vazio quando está tudo certo",()=>{
+    expect(getBillError(10, 2)).toBe("");
+
+})
+
+ test ("pede pelo menos uma pessoa",()=>{
+    expect(getBillError(500, 0)).toBe("Informe pelo menos 1 pessoa");
+
+})
+
+})
