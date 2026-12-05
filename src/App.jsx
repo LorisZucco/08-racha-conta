@@ -1,11 +1,14 @@
-import './App.css'
+import "./App.css";
+
+import BillForm from "./components/BillForm";
 
 function App() {
   return (
-    <>
-      <h1>Hello, World!</h1>
-    </>
-  )
+    <main>
+      <h1>Racha Conta</h1>
+      <BillForm />
+    </main>
+  );
 }
 
-export default App
+export default App;
